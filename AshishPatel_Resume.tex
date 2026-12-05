@@ -1,0 +1,164 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-30pt}
+\setlength{\columnsep}{-1pt}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0pt}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\vline height 0.5pt depth 0.5pt width \textwidth \vspace{-6pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{table*}{XXXXXXXXXX}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{table*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{table*}{XXXXXXXXXX}
+      \textbf{#1} & #2 \\
+    \end{table*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Ashish Patel} \\ \vspace{4pt}
+    \textbf{\large AI-Native Backend Engineer $|$ Java $|$ Spring Boot $|$ GenAI $|$ Claude Certified Architect} \\ \vspace{4pt}
+    \small \href{tel:+917987123074}{\underline{+91 79871 23074}} $|$ \href{mailto:ashishpatel0054@gmail.com}{\underline{ashishpatel0054@gmail.com}} $|$
+    \href{https://linkedin.com/in/ashish-patel-}{\underline{linkedin.com/in/ashish-patel-}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{AI-Native Java Backend Engineer with 2+ years building fault-tolerant microservices for Citi's branded cards platform. \textbf{4$\times$ Claude Certified (incl. Architect – Professional)} with expertise in Spring Boot, GenAI integration, high-scale migrations (3.5M+ accounts), and building self-healing Recovery-as-a-Service (RaaS) frameworks.}
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Engineer $|$ Citi (via Hexaware Technologies)}{Chennai, IN}
+      {Branded Cards Platform}{05/2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Built and enhanced \textbf{50+ REST APIs across 20+ microservices} for Citi partner programs (Amazon, Costco, DoorDash), sustaining high availability during peak transaction volumes.}
+        \resumeItem{Architected \textbf{AI-agent workflows} using GitHub Copilot and custom prompts to accelerate .NET-to-Java microservice migration across 5 legacy services, cutting migration delivery time by \textbf{30\%}.}
+        \resumeItem{Engineered a \textbf{Recovery-as-a-Service (RaaS)} framework with MongoDB state persistence and Resilience4j circuit breakers, enabling step-level workflow auto-recovery and reducing failure impact by \textbf{40\%}.}
+        \resumeItem{Executed financial account migration moving \textbf{3.5M accounts} for Barclays AA with \textbf{99.9\% data integrity} and zero application downtime.}
+        \resumeItem{Raised code quality and test coverage with JUnit 5 and automated BDD (Gherkin) pipelines, reducing manual QA regression cycles.}
+        \resumeItem{Constructed Splunk monitoring dashboards and log analysis flows to accelerate root-cause analysis for P1/P2 production incidents.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Associate Software Engineer $|$ Hexaware Technologies}{Chennai, IN}
+      {Enterprise Banking Domain}{05/2022 -- 05/2024}
+      \resumeItemListStart
+        \resumeItem{Developed core RESTful services and event-driven business logic for enterprise banking applications.}
+        \resumeItem{Optimized SQL and DB2 database queries and indexing, cutting report generation latency by \textbf{15\%}.}
+        \resumeItem{Graduated as the top performer in Hexaware's intensive Java Full-Stack Developer training program.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{GenAI Modernization Agent} $|$ \emph{Java 21, Spring Boot 3, Spring AI, Claude API}}{}
+          \resumeItemListStart
+            \resumeItem{Built an automated backend agent that parses legacy code structures and generates production-ready Spring Boot boilerplate with \textbf{85\% accuracy}.}
+            \resumeItem{Integrated LLM-assisted static analysis to automatically flag security anti-patterns and performance bottlenecks in legacy business logic.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Anthropic (4/4):} Claude Certified Architect – Professional \& Foundations $\cdot$ Developer – Foundations $\cdot$ Associate – Foundations
+    }}
+ \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {LNCT, Bhopal}{Bhopal, IN}
+      {B.Tech in Electronics \& Communication (CGPA: 8.96 / 10)}{07/2019 -- 03/2023}
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages \& Frameworks:} Java (8/17/21), Python, Spring Boot, Spring AI, REST APIs, Microservices, Resilience4j \\
+     \textbf{GenAI \& Agents:} Claude API (Architect Level), GitHub Copilot, Prompt Engineering, Agent Orchestration, Spring AI \\
+     \textbf{Data \& Messaging:} SQL, DB2, MongoDB, Kafka (Exposure) \\
+     \textbf{Cloud, DevOps \& Testing:} JUnit 5, BDD (Gherkin), Docker, Jenkins, Harness, OpenShift, Splunk, Git, Maven
+    }}
+ \end{itemize}
+
+%-----------AWARDS-----------
+\section{Other}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Digital Dynamo Award:} Recognized as the top performer (topper) in Hexaware's Java Spring Boot Full-Stack training.
+    }}
+ \end{itemize}
+
+\end{document}

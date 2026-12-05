@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Patel | AI-Native Java Backend Engineer & Claude Certified Architect</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                        },
+                        accent: {
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card:hover {
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-border {
+            position: relative;
+            background: linear-gradient(135deg, rgba(99,102,241,0.2), rgba(168,85,247,0.2));
+            padding: 1px;
+            border-radius: 1rem;
+        }
+        .gradient-border-inner {
+            background: #0f172a;
+            border-radius: calc(1rem - 1px);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-card border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-purple-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+                    AP
+                </div>
+                <span class="font-bold text-lg tracking-tight text-white group-hover:text-indigo-400 transition-colors">
+                    Ashish Patel
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+                <a href="#experience" class="hover:text-indigo-400 transition-colors">Experience</a>
+                <a href="#certifications" class="hover:text-indigo-400 transition-colors">Certifications</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-3">
+                <a href="AshishPatel_Resume.pdf" download class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-0.5">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>Resume PDF</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-24">
+
+        <!-- Hero Section -->
+        <section id="about" class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+            <!-- Background Glows -->
+            <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-1/3 right-10 w-72 h-72 bg-purple-600/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto">
+                <!-- Profile Photo -->
+                <div class="relative mb-6">
+                    <div class="w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden border-4 border-indigo-500/40 shadow-2xl shadow-indigo-500/20 bg-slate-800">
+                        <img src="ProfilePhoto.jpeg" alt="Ashish Patel" class="w-full h-full object-cover" loading="eager">
+                    </div>
+                    <!-- Decorative ring -->
+                    <div class="absolute -inset-1 rounded-full border-2 border-indigo-500/30 animate-pulse opacity-50"></div>
+                </div>
+
+                <!-- Availability Badge -->
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-indigo-500/30 text-xs font-medium text-indigo-300 mb-6 shadow-inner">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>AI-Native Java Backend Engineer • Open to Opportunities</span>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                    Architecting <span class="gradient-text">Resilient Banking & GenAI</span> Systems
+                </h1>
+
+                <!-- Brief Bio -->
+                <p class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+                    Java Backend Engineer with <strong>2+ years</strong> at Hexaware (Citi Bank Client).
+                    <strong>4× Claude Certified Architect</strong> specializing in Spring Boot microservices, high-scale account migrations (3.5M+), Recovery-as-a-Service (RaaS), and AI-agent legacy modernization.
+                </p>
+
+                <!-- CTA Links -->
+                <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
+                    <a href="mailto:ashishpatel0054@gmail.com" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-slate-950 font-bold text-sm hover:bg-slate-200 transition-all shadow-lg hover:shadow-white/10 hover:-translate-y-0.5">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email Me</span>
+                    </a>
+                    <a href="https://linkedin.com/in/ashish-patel-" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl glass-card text-white font-semibold text-sm hover:bg-slate-800 transition-all hover:-translate-y-0.5">
+                        <i class="fa-brands fa-linkedin text-blue-400"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <button onclick="copyEmail()" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl glass-card text-slate-300 font-medium text-sm hover:text-white hover:bg-slate-800 transition-all" id="copyBtn">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copyBtnText">Copy Email</span>
+                    </button>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 w-full max-w-4xl">
+                    <div class="glass-card p-5 rounded-2xl text-center">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">2+ Yrs</div>
+                        <div class="text-xs text-slate-400 font-medium">Citi Backend Experience</div>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center border-indigo-500/30">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-indigo-400 mb-1">4× Certs</div>
+                        <div class="text-xs text-slate-400 font-medium">Claude Certified Suite</div>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">3.5M+</div>
+                        <div class="text-xs text-slate-400 font-medium">Financial Accounts Migrated</div>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center">
+                        <div class="text-2xl sm:text-3xl font-extrabold text-white mb-1">50+</div>
+                        <div class="text-xs text-slate-400 font-medium">Enterprise REST APIs</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Highlight Section -->
+        <section id="certifications" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="gradient-border">
+                <div class="gradient-border-inner p-6 sm:p-8">
+                    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                        <div class="space-y-2 max-w-xl">
+                            <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-purple-400">
+                                <i class="fa-solid fa-award"></i>
+                                <span>Featured Certification Suite</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-white">Anthropic 4/4 Claude Certified</h2>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Complete mastery across the Anthropic AI ecosystem — covering prompt engineering, agentic architecture, LLM deployment, and enterprise AI design patterns.
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 w-full md:w-auto">
+                            <div class="bg-slate-900/80 border border-purple-500/40 rounded-xl p-3 flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold text-xs">
+                                    <i class="fa-solid fa-crown"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-white">Architect – Professional</div>
+                                    <div class="text-[10px] text-slate-400">Anthropic Certification</div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-700/60 rounded-xl p-3 flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-xs">
+                                    <i class="fa-solid fa-compass-drafting"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-white">Architect – Foundations</div>
+                                    <div class="text-[10px] text-slate-400">Anthropic Certification</div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-700/60 rounded-xl p-3 flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold text-xs">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-white">Developer – Foundations</div>
+                                    <div class="text-[10px] text-slate-400">Anthropic Certification</div>
+                                </div>
+                            </div>
+                            <div class="bg-slate-900/80 border border-slate-700/60 rounded-xl p-3 flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+                                    <i class="fa-solid fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-bold text-white">Associate – Foundations</div>
+                                    <div class="text-[10px] text-slate-400">Anthropic Certification</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight mb-2">Professional Experience</h2>
+                    <p class="text-slate-400 text-sm">Building mission-critical backend microservices for tier-1 financial institutions</p>
+                </div>
+            </div>
+
+            <div class="space-y-8 relative before:absolute before:inset-0 before:left-3 md:before:left-1/2 before:-translate-x-px before:h-full before:w-0.5 before:bg-gradient-to-b before:from-indigo-500 before:via-purple-500/50 before:to-transparent">
+
+                <!-- Role 1: Citi Engagement -->
+                <div class="relative flex flex-col md:flex-row items-start group">
+                    <div class="flex items-center md:contents">
+                        <div class="w-7 h-7 rounded-full bg-indigo-600 border-4 border-slate-950 text-white flex items-center justify-center text-xs shadow-lg shadow-indigo-500/50 z-10 my-1 md:my-0">
+                            <i class="fa-solid fa-briefcase text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div class="w-full pl-8 md:pl-0 md:pr-12 md:w-1/2">
+                        <div class="glass-card p-6 rounded-2xl">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-bold">Citi Bank Client</span>
+                                <span class="text-xs text-slate-400 font-mono">05/2024 – Present</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-1">Software Engineer</h3>
+                            <div class="text-sm font-semibold text-slate-300 mb-4">Hexaware Technologies • Branded Cards Platform</div>
+
+                            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 list-disc list-inside">
+                                <li><strong>AI-Driven Modernization:</strong> Architected AI-agent workflows using GitHub Copilot &amp; custom prompts for 5 .NET-to-Java microservice conversions, cutting migration delivery time by <strong>30%</strong>.</li>
+                                <li><strong>Microservice Scale:</strong> Built &amp; enhanced <strong>50+ REST APIs</strong> across 20+ microservices for Citi partner programs (Amazon, Costco, DoorDash).</li>
+                                <li><strong>Recovery-as-a-Service (RaaS):</strong> Engineered MongoDB-backed step-level recovery with Resilience4j circuit breakers, reducing failure impact by <strong>40%</strong>.</li>
+                                <li><strong>Account Migration:</strong> Delivered Barclays AA financial account migration moving <strong>3.5M accounts</strong> at <strong>99.9% accuracy</strong> with zero downtime.</li>
+                                <li><strong>Quality &amp; Observability:</strong> Built JUnit 5 &amp; BDD (Gherkin) automation test suites; created Splunk monitoring dashboards for P1/P2 MTTR reduction.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Role 2: Associate Software Engineer -->
+                <div class="relative flex flex-col md:flex-row-reverse items-start group">
+                    <div class="flex items-center md:contents">
+                        <div class="w-7 h-7 rounded-full bg-slate-700 border-4 border-slate-950 text-slate-300 flex items-center justify-center text-xs z-10 my-1 md:my-0">
+                            <i class="fa-solid fa-code text-[10px]"></i>
+                        </div>
+                    </div>
+                    <div class="w-full pl-8 md:pl-0 md:pl-12 md:w-1/2">
+                        <div class="glass-card p-6 rounded-2xl">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold">Training Topper Award</span>
+                                <span class="text-xs text-slate-400 font-mono">05/2022 – 05/2024</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-1">Associate Software Engineer</h3>
+                            <div class="text-sm font-semibold text-slate-300 mb-4">Hexaware Technologies • Enterprise Banking</div>
+
+                            <ul class="space-y-2.5 text-xs sm:text-sm text-slate-300 list-disc list-inside">
+                                <li>Developed core RESTful services and event-driven business logic for banking workflows.</li>
+                                <li>Optimized SQL and DB2 database queries and indexing, cutting report generation latency by <strong>15%</strong>.</li>
+                                <li>Awarded <strong>Digital Dynamo Award</strong> for achieving 1st rank in Hexaware's Java Spring Boot Full-Stack developer training.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-3xl font-extrabold text-white tracking-tight mb-3">Technical Stack &amp; Capabilities</h2>
+                <p class="text-slate-400 text-sm">Combining enterprise Java microservices expertise with modern GenAI agent frameworks</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- GenAI & AI Tools -->
+                <div class="glass-card p-6 rounded-2xl border-indigo-500/30">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-3">GenAI &amp; AI Tools</h3>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> <span>Claude API (Architect Level)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> <span>GitHub Copilot &amp; Prompts</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> <span>AI Agent Orchestration</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> <span>Spring AI Integration</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> <span>Codebase Analysis &amp; Migration</span></li>
+                    </ul>
+                </div>
+
+                <!-- Backend Development -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-3">Backend &amp; Resiliency</h3>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> <span>Java (8 / 17 / 21)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> <span>Spring Boot &amp; REST APIs</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> <span>Resilience4j &amp; Circuit Breaker</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> <span>Recovery-as-a-Service (RaaS)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> <span>Microservice Architecture</span></li>
+                    </ul>
+                </div>
+
+                <!-- Databases & Streaming -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-3">Data &amp; Messaging</h3>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> <span>MongoDB (Document DB)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> <span>IBM DB2 &amp; SQL</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> <span>Apache Kafka (Exposure)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> <span>State Persistence &amp; Caching</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blue-400"></i> <span>Database Query Optimization</span></li>
+                    </ul>
+                </div>
+
+                <!-- DevOps & Observability -->
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white mb-3">DevOps &amp; Quality</h3>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>JUnit 5 &amp; BDD (Gherkin)</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>Docker &amp; OpenShift</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>Jenkins &amp; Harness CI/CD</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>Splunk Log Analysis</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-400"></i> <span>SonarQube Code Quality</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-white tracking-tight mb-2">Featured Projects</h2>
+                    <p class="text-slate-400 text-sm">Key architectural and GenAI solutions built for production and innovation</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Project 1 -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between border-indigo-500/30">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-bold font-mono">GenAI &amp; Backend</span>
+                            <span class="text-xs text-slate-400 font-mono">Java 21 • Spring AI</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">GenAI Modernization Agent</h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
+                            Automated backend service modernization tool powered by Claude API and Spring AI. Parses legacy .NET/Java application structures and generates clean Spring Boot boilerplate microservices with 85% accuracy while identifying security anti-patterns.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Spring AI</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Claude API</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Java 21</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">AST Parsing</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold font-mono">Banking Infrastructure</span>
+                            <span class="text-xs text-slate-400 font-mono">MongoDB • Resilience4j</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Recovery-as-a-Service (RaaS) Framework</h3>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
+                            Fault-tolerant transaction processing architecture for Citi product conversion workflows. Implements step-level MongoDB execution state tracking and Resilience4j circuit breakers, allowing automatic resume of failed transaction steps without full process restarts.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-800">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Spring Boot</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Resilience4j</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">MongoDB</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-slate-300 text-[11px] font-mono">Circuit Breaker</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education & Awards Section -->
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Education -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Education</h3>
+                    <div class="text-base font-semibold text-indigo-300 mb-1">B.Tech in Electronics &amp; Communication</div>
+                    <div class="text-sm text-slate-300 mb-3">Lakshmi Narain College of Technology (LNCT), Bhopal</div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold font-mono">
+                        CGPA: 8.96 / 10 • 2019 – 2023
+                    </div>
+                </div>
+
+                <!-- Awards -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Honors &amp; Awards</h3>
+                    <div class="text-base font-semibold text-amber-300 mb-1">Digital Dynamo Award</div>
+                    <div class="text-sm text-slate-300 mb-3">Hexaware Technologies</div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Awarded as the top performer (topper) across the cohort in Hexaware's intensive Java Spring Boot &amp; Full-Stack developer training program.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="glass-card border-t border-slate-800 py-12 mt-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-lg font-bold text-white mb-1">Ashish Patel</div>
+                <div class="text-xs text-slate-400">AI-Native Backend Engineer &amp; Claude Certified Architect</div>
+            </div>
+
+            <div class="flex items-center gap-6 text-sm text-slate-400">
+                <a href="mailto:ashishpatel0054@gmail.com" class="hover:text-indigo-400 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <a href="https://linkedin.com/in/ashish-patel-" target="_blank" class="hover:text-indigo-400 transition-colors flex items-center gap-2">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="AshishPatel_Resume.pdf" download class="hover:text-indigo-400 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>Resume</span>
+                </a>
+            </div>
+
+            <div class="text-xs text-slate-500">
+                © 2026 Ashish Patel. Built with Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Script -->
+    <script>
+        function copyEmail() {
+            const email = "ashishpatel0054@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                const btnText = document.getElementById("copyBtnText");
+                const originalText = btnText.innerText;
+                btnText.innerText = "Copied!";
+                setTimeout(() => {
+                    btnText.innerText = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
